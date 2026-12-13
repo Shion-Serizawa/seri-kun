@@ -28,13 +28,13 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/compiler-rs": "0.5.2",
-    "@cloudflare/workers-types": "5.20261025.1",
-    "@playwright/test": "1.64.1",
-    "@vitest/coverage-v8": "5.0.5",
-    "typescript": "6.0.3",
-    "vite-plus": "1.4.0",
-    "wrangler": "4.152.0"
+    "@astrojs/compiler-rs": "0.5.3",
+    "@cloudflare/workers-types": "5.20261203.1",
+    "@playwright/test": "1.65.2",
+    "@vitest/coverage-v8": "5.1.2",
+    "typescript": "7.0.2",
+    "vite-plus": "1.9.0",
+    "wrangler": "4.171.0"
   },
   "engines": {
     "node": "^24.22.1"
